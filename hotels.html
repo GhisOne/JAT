@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infos Hôtels – JAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .page-hero { padding: calc(var(--nav-h) + 4rem) 2rem 4rem; background: linear-gradient(135deg,#0a1a0a,#0F0F0F); text-align:center; }
+    .page-hero h1 { font-family:var(--font-display); font-size: clamp(2rem,5vw,3.5rem); color:var(--light); margin-bottom:1rem; }
+    .page-hero p  { color:var(--muted); max-width:600px; margin:0 auto; }
+
+    .hotels-filters { max-width:1300px; margin:0 auto; padding:2rem 2rem 0; display:flex; gap:1rem; flex-wrap:wrap; }
+    .filter-btn { font-family:var(--font-ui); font-size:.78rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase;
+      padding:.55rem 1.2rem; border-radius:4px; border:1px solid rgba(201,146,42,.3); color:var(--muted); background:none; cursor:pointer; transition:all var(--transition); }
+    .filter-btn.active, .filter-btn:hover { background:var(--gold); color:var(--dark); border-color:var(--gold); }
+
+    .hotels-grid { max-width:1300px; margin:0 auto; padding:2rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; }
+    .hotel-card { background:var(--dark-2); border-radius:var(--radius); overflow:hidden; border:1px solid rgba(255,255,255,.06); transition:transform var(--transition),box-shadow var(--transition); }
+    .hotel-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-lg); }
+    .hotel-img { height:200px; display:flex; align-items:center; justify-content:center; font-size:4rem; }
+    .hotel-body { padding:1.5rem; }
+    .hotel-stars { color:var(--gold); font-size:.9rem; margin-bottom:.5rem; }
+    .hotel-name { font-family:var(--font-display); font-size:1.2rem; color:var(--light); margin-bottom:.4rem; }
+    .hotel-loc  { font-size:.82rem; color:var(--muted); margin-bottom:.75rem; }
+    .hotel-price { font-family:var(--font-ui); font-weight:700; font-size:1.1rem; color:var(--gold); }
+    .hotel-price small { font-size:.72rem; font-weight:400; color:var(--muted); }
+    .hotel-footer { display:flex; align-items:center; justify-content:space-between; margin-top:1rem; padding-top:1rem; border-top:1px solid rgba(255,255,255,.06); }
+
+    @media(max-width:900px){ .hotels-grid{ grid-template-columns:1fr 1fr; } }
+    @media(max-width:600px){ .hotels-grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+         <img src="assets/images/logo-jat.png" alt="Logo JAT" 
+       style="height:100px;width:auto;object-fit:contain;margin-left:8px;" />
+        <span class="logo-sub">Journal Africain du <em>Tourisme</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="hotels.html" class="nav-link active">Infos Hôtels</a>
+        <a href="reservation.html" class="nav-link">Réservation</a>
+        <a href="actualites.html" class="nav-link">Actu Tourisme</a>
+        <a href="sponsors.html" class="nav-link">Sponsors</a>
+        <a href="login.html" class="nav-link nav-login">Log In</a>
+        <button class="nav-search-btn" aria-label="Recherche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </nav>
+      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="search-overlay" id="searchOverlay">
+      <input type="text" placeholder="Rechercher destinations, articles…" class="search-input" />
+      <button class="search-close" id="searchClose">✕</button>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="section-label">Hébergement</div>
+    <h1>Les meilleurs hôtels d'Afrique</h1>
+    <p>Découvrez une sélection soigneuse des meilleures adresses du continent, du lodge de brousse au palace urbain.</p>
+  </div>
+
+  <div class="hotels-filters">
+    <button class="filter-btn active">Tous</button>
+    <button class="filter-btn">Afrique de l'Est</button>
+    <button class="filter-btn">Afrique de l'Ouest</button>
+    <button class="filter-btn">Afrique Centrale</button>
+    <button class="filter-btn">Maghreb</button>
+    <button class="filter-btn">Afrique du Sud</button>
+  </div>
+
+  <div class="hotels-grid">
+    <div class="hotel-card">
+    <div class="hotel-img" style="height:320px"><img src="assets/images/serenahotel.jpg" alt="hotel de Nairobi"/></div>
+      <div class="hotel-body">
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-name">Serena Hotel Nairobi</div>
+        <div class="hotel-loc">📍 Nairobi, Kenya</div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.75rem">Un havre de luxe au cœur de la capitale kényane, à deux pas du parc national.</p>
+        <div class="hotel-footer">
+          <div class="hotel-price">$280 <small>/ nuit</small></div>
+          <a href="reservation.html" class="btn-primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-img" style="height:320px"><img src="assets/images/mamouniahotel.jpg" alt="hotel de Marrakech"/></div>
+      <div class="hotel-body">
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-name">La Mamounia Marrakech</div>
+        <div class="hotel-loc">📍 Marrakech, Maroc</div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.75rem">L'un des palaces les plus célèbres du monde, entre jardins andalous et décor mauresque.</p>
+        <div class="hotel-footer">
+          <div class="hotel-price">$450 <small>/ nuit</small></div>
+          <a href="reservation.html" class="btn-primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+         <div class="hotel-img" style="height:320px"><img src="assets/images/radisonhotel.jpg" alt="hotel du senegal"/></div>
+      <div class="hotel-body">
+        <div class="hotel-stars">★★★★</div>
+        <div class="hotel-name">Radisson Blu Dakar</div>
+        <div class="hotel-loc">📍 Dakar, Sénégal</div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.75rem">Face à l'océan Atlantique, une vue imprenable et un accès privilégié à la presqu'île du Cap-Vert.</p>
+        <div class="hotel-footer">
+          <div class="hotel-price">$190 <small>/ nuit</small></div>
+          <a href="reservation.html" class="btn-primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+     <div class="hotel-img" style="height:320px"><img src="assets/images/Singita.jpg" alt="lodge de Tanzanie"/></div>
+      <div class="hotel-body">
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-name">Singita Grumeti</div>
+        <div class="hotel-loc">📍 Serengeti, Tanzanie</div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.75rem">Un lodge exclusif au cœur du Serengeti, pour vivre la grande migration au plus près.</p>
+        <div class="hotel-footer">
+          <div class="hotel-price">$1,200 <small>/ nuit</small></div>
+          <a href="reservation.html" class="btn-primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-img" style="height:320px"><img src="assets/images/constancel.jpg" alt="plage des Seychelles"/></div>
+      <div class="hotel-body">
+        <div class="hotel-stars">★★★★★</div>
+        <div class="hotel-name">Constance Lemuria</div>
+        <div class="hotel-loc">📍 Praslin, Seychelles</div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.75rem">Un resort de rêve sur l'une des plus belles plages des Seychelles, entre lagon et forêt tropicale.</p>
+        <div class="hotel-footer">
+          <div class="hotel-price">$890 <small>/ nuit</small></div>
+          <a href="reservation.html" class="btn-primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-img" style="height:320px"><img src="assets/images/lacabidjan.jpg" alt="hôtel du lac Abidjan"/></div>
+      <div class="hotel-body">
+        <div class="hotel-stars">★★★★</div>
+        <div class="hotel-name">Hôtel du Lac Abidjan</div>
+        <div class="hotel-loc">📍 Abidjan, Côte d'Ivoire</div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.75rem">Vue panoramique sur la lagune Ébrié depuis les chambres et le restaurant rooftop.</p>
+        <div class="hotel-footer">
+          <div class="hotel-price">$160 <small>/ nuit</small></div>
+          <a href="reservation.html" class="btn-primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" style="margin-top:4rem">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo"><span class="logo-j">J</span><span class="logo-a">A</span><span class="logo-t">T</span></div>
+        <p class="logo-sub">Journal Africain du <em>Tourisme</em></p>
+        <p class="footer-desc">Votre espace pour connaître le tourisme africain.</p>
+      </div>
+      <div class="footer-links"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="hotels.html">Infos Hôtels</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+        <li><a href="actualites.html">Actu Tourisme</a></li>
+      </ul></div>
+      <div class="footer-links"><h4>Informations</h4><ul>
+        <li><a href="#">À propos</a></li><li><a href="#">Contact</a></li>
+        <li><a href="#">Confidentialité</a></li>
+      </ul></div>
+      <div class="footer-social"><h4>Retrouvez-nous</h4>
+      <div class="social-icons">
+        <a href="https://instagram.com/VOTRE_COMPTE" class="social-icon" aria-label="Instagram">
+          <img src="assets/images/icon-instagram.svg" alt="Instagram" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://facebook.com/VOTRE_COMPTE" class="social-icon" aria-label="Facebook">
+          <img src="assets/images/icon-facebook.svg" alt="Facebook" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://youtube.com/VOTRE_COMPTE" class="social-icon" aria-label="YouTube">
+          <img src="assets/images/icon-youtube.svg" alt="YouTube" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://whatsapp.com/VOTRE_COMPTE" class="social-icon" aria-label="WhatsApp">
+          <img src="assets/images/icon-whatsapp.svg" alt="WhatsApp" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://linkedin.com/VOTRE_COMPTE" class="social-icon" aria-label="LinkedIn">
+          <img src="assets/images/icon-linkedin.svg" alt="LinkedIn" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 JAT – Journal Africain du Tourisme. Tous droits réservés.</p></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

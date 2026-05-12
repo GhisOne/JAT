@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actu Tourisme – JAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .page-hero { padding:calc(var(--nav-h) + 4rem) 2rem 4rem; background:linear-gradient(135deg,#0a1a0a,#0F0F0F); text-align:center; }
+    .page-hero h1 { font-family:var(--font-display); font-size:clamp(2rem,5vw,3.5rem); color:var(--light); margin-bottom:1rem; }
+    .page-hero p  { color:var(--muted); max-width:600px; margin:0 auto; }
+
+    .actu-wrap { max-width:1300px; margin:0 auto; padding:3rem 2rem 5rem; display:grid; grid-template-columns:1fr 320px; gap:3rem; }
+    @media(max-width:900px){ .actu-wrap{ grid-template-columns:1fr; } }
+
+    .actu-grid { display:flex; flex-direction:column; gap:2rem; }
+    .big-article { display:grid; grid-template-columns:1fr 1fr; background:var(--dark-2); border-radius:var(--radius); overflow:hidden; border:1px solid rgba(255,255,255,.06); transition:box-shadow var(--transition); }
+    .big-article:hover { box-shadow:var(--shadow-lg); }
+    .big-article-img { min-height:280px; display:flex; align-items:center; justify-content:center; font-size:5rem; }
+    .big-article-body { padding:2.5rem; display:flex; flex-direction:column; gap:.6rem; }
+    .big-article-body h2 { font-family:var(--font-display); font-size:1.6rem; color:var(--light); }
+    .big-article-body p  { font-size:.9rem; color:var(--muted); line-height:1.75; }
+    .article-meta { font-family:var(--font-ui); font-size:.72rem; color:var(--muted); letter-spacing:.08em; }
+
+    .small-articles { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
+    .small-card { background:var(--dark-2); border-radius:var(--radius); overflow:hidden; border:1px solid rgba(255,255,255,.06); transition:transform var(--transition); }
+    .small-card:hover { transform:translateY(-4px); }
+    .small-card-img { height:160px; display:flex; align-items:center; justify-content:center; font-size:3.5rem; }
+    .small-card-body { padding:1.25rem; }
+    .small-card-body h3 { font-family:var(--font-display); font-size:1rem; color:var(--light); margin-bottom:.4rem; }
+    .small-card-body p  { font-size:.82rem; color:var(--muted); margin-bottom:.75rem; }
+
+    @media(max-width:600px){ .big-article{grid-template-columns:1fr;} .small-articles{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo-jat.png" alt="Logo JAT" 
+       style="height:100px;width:auto;object-fit:contain;margin-left:8px;" />
+        <span class="logo-sub">Journal Africain du <em>Tourisme</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="hotels.html" class="nav-link">Infos Hôtels</a>
+        <a href="reservation.html" class="nav-link">Réservation</a>
+        <a href="actualites.html" class="nav-link active">Actu Tourisme</a>
+        <a href="sponsors.html" class="nav-link">Sponsors</a>
+        <a href="login.html" class="nav-link nav-login">Log In</a>
+        <button class="nav-search-btn" aria-label="Recherche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </nav>
+      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="search-overlay" id="searchOverlay">
+      <input type="text" placeholder="Rechercher…" class="search-input" />
+      <button class="search-close" id="searchClose">✕</button>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="section-label">Actualités</div>
+    <h1>Actu du tourisme africain</h1>
+    <p>Les dernières nouvelles, tendances et reportages sur le tourisme en Afrique.</p>
+  </div>
+
+  <div class="actu-wrap">
+    <main class="actu-grid">
+      <article class="big-article">
+        <div class="big-article-img" style="background:linear-gradient(135deg,#1a472a,#2d5a27)">🐘</div>
+        <div class="big-article-body">
+          <span class="tag tag--nature">Nature · Gabon</span>
+          <div class="article-meta">15 Avril 2025 · Art. Ruth Ded</div>
+          <h2>Makita et Babika sont nés au Parc Loango</h2>
+          <p>Banaka, la plus vieille éléphante du Gabon, a mis bas deux éléphanteaux. Le Parc National Loango vous invite à vivre cette aventure unique au cœur de la forêt gabonaise.</p>
+          <a href="#" class="btn-primary" style="margin-top:auto;align-self:flex-start">Lire l'article →</a>
+        </div>
+      </article>
+
+      <div class="small-articles">
+        <article class="small-card">
+          <div class="small-card-img" style="background:linear-gradient(135deg,#3d0000,#8B0000)">🦁</div>
+          <div class="small-card-body">
+            <span class="tag">Safari</span>
+            <h3>Grande migration : record d'affluence en 2024</h3>
+            <p>Le Serengeti a enregistré un nombre historique de visiteurs lors de la grande migration.</p>
+            <a href="#" class="btn-text">Lire →</a>
+          </div>
+        </article>
+        <article class="small-card">
+          <div class="small-card-img" style="background:linear-gradient(135deg,#00334d,#005577)">🌊</div>
+          <div class="small-card-body">
+            <span class="tag tag--culture">Tourisme balnéaire</span>
+            <h3>Zanzibar, nouvelle destination de luxe</h3>
+            <p>L'île tanzanienne attire de plus en plus de voyageurs haut de gamme grâce à ses nouvelles infrastructures.</p>
+            <a href="#" class="btn-text">Lire →</a>
+          </div>
+        </article>
+        <article class="small-card">
+          <div class="small-card-img" style="background:linear-gradient(135deg,#3a1f00,#8B5E00)">🏔️</div>
+          <div class="small-card-body">
+            <span class="tag tag--safari">Aventure</span>
+            <h3>Kilimandjaro : nouvelles voies d'accès</h3>
+            <p>De nouveaux itinéraires balisés permettent d'accéder au toit de l'Afrique plus facilement.</p>
+            <a href="#" class="btn-text">Lire →</a>
+          </div>
+        </article>
+        <article class="small-card">
+          <div class="small-card-img" style="background:linear-gradient(135deg,#1a0a3a,#3a1a6a)">🏙️</div>
+          <div class="small-card-body">
+            <span class="tag">Business</span>
+            <h3>Addis-Abeba, hub des conférences africaines</h3>
+            <p>L'Éthiopie consolide sa position de capitale des forums panafricains et tech.</p>
+            <a href="#" class="btn-text">Lire →</a>
+          </div>
+        </article>
+      </div>
+
+      <article class="big-article">
+        <div class="big-article-img" style="background:linear-gradient(135deg,#001a3a,#003377)">✈️</div>
+        <div class="big-article-body">
+          <span class="tag">Transport aérien</span>
+          <div class="article-meta">10 Avril 2025</div>
+          <h2>Ethiopian Airlines ouvre 12 nouvelles liaisons africaines</h2>
+          <p>La compagnie panafricaine continue son expansion avec des connexions inédites vers des destinations secondaires du continent, facilitant le tourisme intrarégional.</p>
+          <a href="#" class="btn-primary" style="margin-top:auto;align-self:flex-start">Lire l'article →</a>
+        </div>
+      </article>
+    </main>
+
+    <aside class="articles-sidebar">
+      <div class="sidebar-widget">
+        <div class="sidebar-label">Tendances du moment</div>
+        <ul class="trending-list">
+          <li><span class="trend-num">01</span><a href="#">Éco-tourisme au Gabon</a></li>
+          <li><span class="trend-num">02</span><a href="#">Visa africain unique</a></li>
+          <li><span class="trend-num">03</span><a href="#">Routes de la soie africaines</a></li>
+          <li><span class="trend-num">04</span><a href="#">Tourisme médical</a></li>
+          <li><span class="trend-num">05</span><a href="#">Digital nomades en Afrique</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-widget">
+        <div class="sidebar-label">Catégories</div>
+        <ul class="trending-list">
+          <li><span>🦁</span><a href="#">Safari & Nature</a></li>
+          <li><span>🏛️</span><a href="#">Culture & Patrimoine</a></li>
+          <li><span>🍽️</span><a href="#">Gastronomie</a></li>
+          <li><span>✈️</span><a href="#">Transport & Compagnies</a></li>
+          <li><span>🏨</span><a href="#">Hôtellerie</a></li>
+          <li><span>📊</span><a href="#">Statistiques</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-widget newsletter-box" style="padding:1.5rem">
+        <h3 style="font-size:1.1rem;margin-bottom:.5rem">📬 Newsletter</h3>
+        <p style="font-size:.83rem;margin-bottom:1rem">Recevez l'actu tourisme chaque semaine.</p>
+        <div class="newsletter-form" style="flex-direction:column;gap:.75rem">
+          <input type="email" placeholder="Votre email…" />
+          <button class="btn-primary" style="width:100%;text-align:center">S'abonner</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo"><span class="logo-j">J</span><span class="logo-a">A</span><span class="logo-t">T</span></div>
+        <p class="logo-sub">Journal Africain du <em>Tourisme</em></p>
+        <p class="footer-desc">Votre espace pour connaître le tourisme africain.</p>
+      </div>
+      <div class="footer-links"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="hotels.html">Infos Hôtels</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+        <li><a href="actualites.html">Actu Tourisme</a></li>
+      </ul></div>
+      <div class="footer-links"><h4>Informations</h4><ul>
+        <li><a href="#">À propos</a></li><li><a href="#">Contact</a></li>
+      </ul></div>
+      <div class="footer-social"><h4>Retrouvez-nous</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📸</a><a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">▶️</a><a href="#" class="social-icon">💬</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 JAT – Journal Africain du Tourisme. Tous droits réservés.</p></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

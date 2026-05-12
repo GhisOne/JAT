@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sponsors – JAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .page-hero { padding:calc(var(--nav-h) + 4rem) 2rem 4rem; background:linear-gradient(135deg,#0a1a0a,#0F0F0F); text-align:center; }
+    .page-hero h1 { font-family:var(--font-display); font-size:clamp(2rem,5vw,3.5rem); color:var(--light); margin-bottom:1rem; }
+    .page-hero p  { color:var(--muted); max-width:600px; margin:0 auto; }
+
+    .sponsors-wrap { max-width:1300px; margin:0 auto; padding:3rem 2rem 5rem; }
+
+    .sponsor-tiers { display:flex; flex-direction:column; gap:4rem; }
+    .tier-label { font-family:var(--font-ui); font-size:.75rem; font-weight:700; letter-spacing:.25em; text-transform:uppercase; color:var(--gold); margin-bottom:1.5rem; padding-bottom:.75rem; border-bottom:1px solid rgba(201,146,42,.2); }
+    .tier-title { font-family:var(--font-display); font-size:1.5rem; color:var(--light); margin-bottom:2rem; }
+
+    .sponsor-cards { display:grid; gap:1.5rem; }
+    .sponsor-cards--3 { grid-template-columns:repeat(3,1fr); }
+    .sponsor-cards--4 { grid-template-columns:repeat(4,1fr); }
+
+    .scard {
+      background:var(--dark-2);
+      border-radius:var(--radius);
+      padding:2rem;
+      border:1px solid rgba(255,255,255,.06);
+      display:flex; flex-direction:column; align-items:center; text-align:center; gap:1rem;
+      transition:transform var(--transition), border-color var(--transition);
+    }
+    .scard:hover { transform:translateY(-6px); border-color:rgba(201,146,42,.3); }
+    .scard--gold { border-color:rgba(201,146,42,.4); background:linear-gradient(160deg,rgba(201,146,42,.08),var(--dark-2)); }
+    .scard-emoji { font-size:3.5rem; }
+    .scard-name { font-family:var(--font-ui); font-weight:700; font-size:1.1rem; color:var(--light); }
+    .scard-desc { font-size:.85rem; color:var(--muted); }
+    .scard-badge { font-family:var(--font-ui); font-size:.68rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:.2rem .7rem; border-radius:2px; background:var(--gold); color:var(--dark); }
+
+    .become-sponsor { background:linear-gradient(135deg,var(--green-dark),#0a2a0a); border-radius:var(--radius-lg); padding:4rem; text-align:center; border:1px solid rgba(45,122,45,.3); margin-top:4rem; }
+    .become-sponsor h2 { font-family:var(--font-display); font-size:2.2rem; margin-bottom:1rem; }
+    .become-sponsor p { color:rgba(245,240,232,.7); max-width:600px; margin:0 auto 2rem; }
+
+    @media(max-width:900px){ .sponsor-cards--3,.sponsor-cards--4{ grid-template-columns:1fr 1fr; } }
+    @media(max-width:500px){ .sponsor-cards--3,.sponsor-cards--4{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo-jat.png" alt="Logo JAT" 
+       style="height:100px;width:auto;object-fit:contain;margin-left:8px;" />
+        <span class="logo-sub">Journal Africain du <em>Tourisme</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="hotels.html" class="nav-link">Infos Hôtels</a>
+        <a href="reservation.html" class="nav-link">Réservation</a>
+        <a href="actualites.html" class="nav-link">Actu Tourisme</a>
+        <a href="sponsors.html" class="nav-link active">Sponsors</a>
+        <a href="login.html" class="nav-link nav-login">Log In</a>
+        <button class="nav-search-btn" aria-label="Recherche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </nav>
+      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="search-overlay" id="searchOverlay">
+      <input type="text" placeholder="Rechercher…" class="search-input" />
+      <button class="search-close" id="searchClose">✕</button>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="section-label">Partenariats</div>
+    <h1>Nos partenaires &amp; sponsors</h1>
+    <p>Ils soutiennent le développement du tourisme africain et la mission du JAT.</p>
+  </div>
+
+  <div class="sponsors-wrap">
+    <div class="sponsor-tiers">
+      <!-- Gold -->
+      <div>
+        <div class="tier-label">Partenaires or</div>
+        <div class="sponsor-cards sponsor-cards--3">
+          <div class="scard scard--gold">
+            <div class="scard-emoji">✈️</div>
+            <div class="scard-badge">Or</div>
+            <div class="scard-name">Air France</div>
+            <div class="scard-desc">Partenaire aérien officiel, reliant l'Europe et l'Afrique depuis plus de 70 ans.</div>
+            <a href="#" class="btn-outline">Visiter</a>
+          </div>
+          <div class="scard scard--gold">
+            <div class="scard-emoji">🟢</div>
+            <div class="scard-badge">Or</div>
+            <div class="scard-name">Ethiopian Airlines</div>
+            <div class="scard-desc">La compagnie panafricaine leader, connectant 60+ destinations sur le continent.</div>
+            <a href="#" class="btn-outline">Visiter</a>
+          </div>
+          <div class="scard scard--gold">
+            <div class="scard-emoji">🏨</div>
+            <div class="scard-badge">Or</div>
+            <div class="scard-name">Novotel Hotels</div>
+            <div class="scard-desc">Hôtels &amp; Resorts premium présents dans les grandes villes africaines.</div>
+            <a href="#" class="btn-outline">Visiter</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Silver -->
+      <div>
+        <div class="tier-label">Partenaires argent</div>
+        <div class="sponsor-cards sponsor-cards--4">
+          <div class="scard">
+            <div class="scard-emoji">🔴</div>
+            <div class="scard-name">Royal Air Maroc</div>
+            <div class="scard-desc">La compagnie nationale marocaine, hub de Casablanca.</div>
+          </div>
+          <div class="scard">
+            <div class="scard-emoji">🌍</div>
+            <div class="scard-name">SKY Travel</div>
+            <div class="scard-desc">Agence de voyages spécialisée dans les destinations africaines.</div>
+          </div>
+          <div class="scard">
+            <div class="scard-emoji">☕</div>
+            <div class="scard-name">African Café</div>
+            <div class="scard-desc">Réseau de cafés et restaurants de cuisine africaine contemporaine.</div>
+          </div>
+          <div class="scard">
+            <div class="scard-emoji">🟡</div>
+            <div class="scard-name">McDonald's Africa</div>
+            <div class="scard-desc">Présent dans 10 pays africains, sponsor de l'édition tourisme &amp; gastronomie.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Media -->
+      <div>
+        <div class="tier-label">Partenaires médias</div>
+        <div class="sponsor-cards sponsor-cards--3">
+          <div class="scard">
+            <div class="scard-emoji">📰</div>
+            <div class="scard-name">Jeune Afrique</div>
+            <div class="scard-desc">Le magazine de référence sur l'actualité africaine.</div>
+          </div>
+          <div class="scard">
+            <div class="scard-emoji">📡</div>
+            <div class="scard-name">Africa 24</div>
+            <div class="scard-desc">La chaîne d'information panafricaine en continu.</div>
+          </div>
+          <div class="scard">
+            <div class="scard-emoji">📱</div>
+            <div class="scard-name">Afrik.com</div>
+            <div class="scard-desc">Premier portail d'information en ligne dédié à l'Afrique.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="become-sponsor">
+      <div class="section-label">Rejoignez-nous</div>
+      <h2>Devenez partenaire du JAT</h2>
+      <p>Votre marque mérite d'être vue par des milliers de passionnés du tourisme africain. Contactez-nous pour découvrir nos offres de partenariat.</p>
+      <a href="reservation.html" class="btn-primary">Nous contacter</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark footer-logo"><span class="logo-j">J</span><span class="logo-a">A</span><span class="logo-t">T</span></div>
+        <p class="logo-sub">Journal Africain du <em>Tourisme</em></p>
+        <p class="footer-desc">Votre espace pour connaître le tourisme africain.</p>
+      </div>
+      <div class="footer-links"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li><li><a href="hotels.html">Infos Hôtels</a></li>
+        <li><a href="reservation.html">Réservation</a></li><li><a href="actualites.html">Actu Tourisme</a></li>
+      </ul></div>
+      <div class="footer-links"><h4>Informations</h4><ul>
+        <li><a href="#">À propos</a></li><li><a href="#">Contact</a></li>
+      </ul></div>
+      <div class="footer-social"><h4>Retrouvez-nous</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon">📸</a><a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">▶️</a><a href="#" class="social-icon">💬</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 JAT – Journal Africain du Tourisme. Tous droits réservés.</p></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

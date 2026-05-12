@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion – JAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { min-height:100vh; display:flex; flex-direction:column; }
+    .login-page {
+      flex:1;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      min-height:100vh;
+    }
+    .login-visual {
+      background: linear-gradient(160deg,#0a1a0a 0%,#1a4d1a 50%,#0F0F0F 100%);
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      padding:4rem 3rem;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+    .login-visual::before {
+      content:'🌍';
+      position:absolute;
+      font-size:20rem;
+      opacity:.04;
+      top:50%; left:50%;
+      transform:translate(-50%,-50%);
+    }
+    .login-visual .big-logo-mark { font-size:5rem; margin-bottom:1.5rem; }
+    .login-visual h2 { font-family:var(--font-display); font-size:2rem; color:var(--light); margin-bottom:1rem; }
+    .login-visual p  { color:var(--muted); font-size:.95rem; max-width:320px; }
+
+    .login-form-side {
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      padding:4rem 3rem;
+      background:var(--dark-2);
+    }
+    .login-box { width:100%; max-width:420px; }
+    .login-box h1 { font-family:var(--font-display); font-size:2rem; color:var(--light); margin-bottom:.4rem; }
+    .login-box .sub { color:var(--muted); font-size:.88rem; margin-bottom:2rem; }
+
+    .form-group { display:flex; flex-direction:column; gap:.5rem; margin-bottom:1.25rem; }
+    .form-label { font-family:var(--font-ui); font-size:.75rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+    .form-control {
+      padding:.85rem 1rem;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:6px;
+      color:var(--light);
+      font-family:var(--font-body);
+      font-size:.95rem;
+      outline:none;
+      transition:border-color var(--transition),background var(--transition);
+      width:100%;
+    }
+    .form-control:focus { border-color:var(--gold); background:rgba(201,146,42,.06); }
+
+    .form-extras { display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem; font-size:.82rem; }
+    .form-extras label { display:flex; align-items:center; gap:.5rem; color:var(--muted); cursor:pointer; }
+    .form-extras a { color:var(--gold); }
+
+    .btn-login { width:100%; padding:.9rem; font-size:.88rem; }
+    .divider { display:flex; align-items:center; gap:1rem; margin:1.5rem 0; color:var(--muted); font-size:.8rem; font-family:var(--font-ui); }
+    .divider::before, .divider::after { content:''; flex:1; height:1px; background:rgba(255,255,255,.08); }
+
+    .social-logins { display:flex; gap:.75rem; }
+    .social-login-btn {
+      flex:1; padding:.75rem;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:6px;
+      color:var(--light);
+      font-family:var(--font-ui);
+      font-size:.8rem;
+      cursor:pointer;
+      transition:all var(--transition);
+      display:flex; align-items:center; justify-content:center; gap:.5rem;
+    }
+    .social-login-btn:hover { background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.2); }
+
+    .register-link { text-align:center; margin-top:2rem; font-size:.85rem; color:var(--muted); }
+    .register-link a { color:var(--gold); font-weight:600; }
+
+    @media(max-width:800px){ .login-page{ grid-template-columns:1fr; } .login-visual{ display:none; } }
+  </style>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-mark"><span class="logo-j">J</span><span class="logo-a">A</span><span class="logo-t">T</span></div>
+        <span class="logo-sub">Journal Africain du <em>Tourisme</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="hotels.html" class="nav-link">Infos Hôtels</a>
+        <a href="reservation.html" class="nav-link">Réservation</a>
+        <a href="actualites.html" class="nav-link">Actu Tourisme</a>
+        <a href="sponsors.html" class="nav-link">Sponsors</a>
+        <a href="login.html" class="nav-link nav-login active">Log In</a>
+      </nav>
+      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="login-page" style="padding-top:var(--nav-h)">
+    <div class="login-visual">
+      <div class="big-logo-mark">
+        <span class="blm-j">J</span><span class="blm-a">A</span><span class="blm-t">T</span>
+      </div>
+      <h2>Bienvenue sur le JAT</h2>
+      <p>Accédez à vos réservations, suivez vos articles favoris et profitez d'offres exclusives pour les membres.</p>
+    </div>
+
+    <div class="login-form-side">
+      <div class="login-box">
+        <h1>Connexion</h1>
+        <p class="sub">Connectez-vous à votre espace membre.</p>
+
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="vous@exemple.com" id="loginEmail" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mot de passe</label>
+          <input type="password" class="form-control" placeholder="••••••••" id="loginPassword" />
+        </div>
+
+        <div class="form-extras">
+          <label><input type="checkbox" /> Se souvenir de moi</label>
+          <a href="#">Mot de passe oublié ?</a>
+        </div>
+
+        <button class="btn-primary btn-login" id="loginBtn">Se connecter</button>
+
+        <div class="divider">ou continuer avec</div>
+
+        <div class="social-logins">
+          <button class="social-login-btn">📘 Facebook</button>
+          <button class="social-login-btn">🔴 Google</button>
+        </div>
+
+        <div class="register-link">
+          Pas encore de compte ? <a href="#">Créer un compte</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('loginBtn').addEventListener('click', () => {
+      const email = document.getElementById('loginEmail').value.trim();
+      const pass  = document.getElementById('loginPassword').value;
+      if (!email || !pass) { alert('Veuillez remplir tous les champs.'); return; }
+      alert('Connexion simulée — intégrez votre backend ici.');
+    });
+  </script>
+</body>
+</html>

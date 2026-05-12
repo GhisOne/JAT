@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAT – Journal Africain du Tourisme | Votre guide du tourisme africain</title>
+  <meta name="description" content="JAT – Journal Africain du Tourisme : actualités, hôtels, réservations, destinations et culture africaine. Votre espace pour connaître le tourisme africain." />
+  <meta name="keywords" content="tourisme africain, voyage afrique, safari, hôtels afrique, gabon, kenya, maroc, afrique du sud, culture africaine" />
+  <meta name="author" content="Journal Africain du Tourisme" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.journal-africain-tourisme.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="JAT – Journal Africain du Tourisme" />
+  <meta property="og:description" content="Votre espace pour connaître le tourisme africain." />
+  <meta property="og:image" content="assets/images/cover_afrique.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="JAT – Journal Africain du Tourisme" />
+  <meta name="twitter:image" content="assets/images/cover_afrique.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>(function(){ emailjs.init({ publicKey: "YOUR_PUBLIC_KEY" }); })();</script>
+  <style>
+    .lang-switcher { display:flex;align-items:center;border:1px solid rgba(201,146,42,.4);border-radius:4px;overflow:hidden;margin-left:.75rem;flex-shrink:0; }
+    .lang-btn { font-family:var(--font-ui);font-size:.7rem;font-weight:700;letter-spacing:.1em;padding:.35rem .65rem;color:var(--muted);background:none;border:none;cursor:pointer;transition:all var(--transition); }
+    .lang-btn.active { background:var(--gold);color:var(--dark); }
+    .lang-btn:not(.active):hover { color:var(--gold); }
+    .hero-bg-img { position:absolute;inset:0;background:url('assets/images/cover_afrique.jpg') center/cover no-repeat; }
+    .hero-bg-img::after { content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,15,10,.92) 0%,rgba(10,15,10,.7) 60%,rgba(10,15,10,.3) 100%); }
+    .nav-logo-img { height:42px;width:auto;object-fit:contain; }
+    .culture-card-img img,.photo-card img { width:100%;height:100%;object-fit:cover;display:block; }
+    .culture-card-img { overflow:hidden; }
+    .photo-card { overflow:hidden;position:relative; }
+    .photo-card img { transition:transform .5s ease; }
+    .photo-card:hover img { transform:scale(1.08); }
+    .emirates-banner { background:url('assets/images/emirates-affiche.jpg') center/cover no-repeat;position:relative; }
+    .emirates-banner::before { content:'';position:absolute;inset:0;background:rgba(150,20,10,.78);border-radius:var(--radius); }
+    .emirates-content { position:relative;z-index:1; }
+    .dest-grid { display:grid;grid-template-columns:repeat(4,1fr);gap:1rem; }
+    .dest-card { display:block;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:.75;text-decoration:none; }
+    .dest-card img { width:100%;height:100%;object-fit:cover;transition:transform .5s; }
+    .dest-card:hover img { transform:scale(1.07); }
+    .dest-card-overlay { position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75) 0%,transparent 60%);display:flex;align-items:flex-end;padding:1.25rem; }
+    .dest-region { font-family:var(--font-ui);font-size:.7rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:.2rem; }
+    .dest-name { font-family:var(--font-display);font-size:1.3rem;color:#fff; }
+    .gastro-img { height:180px;overflow:hidden; }
+    .gastro-img img { width:100%;height:100%;object-fit:cover;transition:transform .4s; }
+    .gastro-img img:hover { transform:scale(1.05); }
+    .article-card-img-real { height:200px;overflow:hidden; }
+    .article-card-img-real img { width:100%;height:100%;object-fit:cover; }
+    @media(max-width:900px){ .dest-grid{grid-template-columns:1fr 1fr;} }
+    @media(max-width:500px){ .dest-grid{grid-template-columns:1fr 1fr;} }
+  </style>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+           <img src="assets/images/logo-jat.png" alt="Logo JAT" 
+       style="height:100px;width:auto;object-fit:contain;margin-left:8px;" />
+        <span class="logo-sub">Journal Africain du <em>Tourisme</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html"       class="nav-link active"  data-fr="Accueil"       data-en="Home">Accueil</a>
+      <a href="hotels.html"      class="nav-link"         data-fr="Infos Hôtels"  data-en="Hotels">Infos Hôtels</a>
+      <a href="reservation.html" class="nav-link"         data-fr="Réservation"   data-en="Book">Réservation</a>
+      <a href="actualites.html"  class="nav-link"         data-fr="Actu Tourisme" data-en="News">Actu Tourisme</a>
+      <a href="sponsors.html"    class="nav-link"         data-fr="Sponsors"      data-en="Sponsors">Sponsors</a>
+      <a href="login.html"       class="nav-link nav-login" data-fr="Log In"      data-en="Log In">Log In</a>
+      <button class="nav-search-btn" aria-label="Recherche">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btnFR">FR</button>
+        <button class="lang-btn" id="btnEN">EN</button>
+      </div>
+    </nav>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="search-overlay" id="searchOverlay">
+    <input type="text" class="search-input" placeholder="Rechercher destinations, articles…" />
+    <button class="search-close" id="searchClose">✕</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"><div class="hero-bg-img"></div></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-fr="Bienvenue sur" data-en="Welcome to">Bienvenue sur</p>
+    <div class="hero-logo-big" style="margin-bottom:2rem">
+      <img src="assets/images/logo-jat.png" alt="JAT" style="height:clamp(80px,18vw,640px);width:auto;object-fit:contain;filter:drop-shadow(0 4px 32px rgba(0,0,0,.6))" />
+    </div>
+    <h1 class="hero-tagline" data-fr="Votre espace pour<br><em>connaître</em> le tourisme<br>Africain" data-en="Your gateway to<br><em>discover</em> African<br>Tourism">
+      Votre espace pour<br><em>connaître</em> le tourisme<br>Africain
+    </h1>
+    <div class="hero-cta-row">
+      <a href="actualites.html" class="btn-primary" data-fr="Explorer les actualités" data-en="Explore News">Explorer les actualités</a>
+      <a href="reservation.html" class="btn-outline" data-fr="Réserver maintenant" data-en="Book Now">Réserver maintenant</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span data-fr="Défiler" data-en="Scroll">Défiler</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<section class="featured-strip">
+  <div class="strip-item"><div class="strip-icon"></div><div><h3 data-fr="Culture & Artisanat" data-en="Culture & Crafts">Culture &amp; Artisanat</h3><p data-fr="Les savoirs faire africains" data-en="African traditional arts">Les savoirs faire africains</p></div></div>
+  <div class="strip-divider"></div>
+  <div class="strip-item"><div class="strip-icon"></div><div><h3 data-fr="Gastronomie" data-en="Gastronomy">Gastronomie</h3><p data-fr="Saveurs et parfums africains" data-en="African flavours & aromas">Saveurs et parfums africains</p></div></div>
+  <div class="strip-divider"></div>
+  <div class="strip-item"><div class="strip-icon"></div><div><h3 data-fr="Statistiques" data-en="Statistics">Statistiques</h3><p data-fr="Données du tourisme africain" data-en="African tourism data">Données du tourisme africain</p></div></div>
+  <div class="strip-divider"></div>
+  <div class="strip-item"><div class="strip-icon"></div><div><h3 data-fr="Hôtels & Séjours" data-en="Hotels & Stays">Hôtels &amp; Séjours</h3><p data-fr="Les meilleures adresses" data-en="The best addresses">Les meilleures adresses</p></div></div>
+</section>
+
+<!-- CULTURE -->
+<section class="content-section culture-section">
+  <div class="section-header">
+    <div class="section-label" data-fr="Découverte" data-en="Discovery">Découverte</div>
+    <h2 class="section-title" data-fr="Les savoirs faire africains" data-en="African Traditional Arts">Les savoirs faire africains</h2>
+    <p class="section-subtitle" data-fr="Autour de la culture et de l'artisanat" data-en="Culture and craftsmanship">Autour de la culture et de l'artisanat</p>
+  </div>
+  <div class="culture-grid">
+    <div class="culture-card culture-card--large">
+      <div class="culture-card-img" style="height:320px"><img src="assets/images/masque-3.jpg" alt="Masque africain" loading="lazy" /></div>
+      <div class="culture-card-body">
+        <span class="tag" data-fr="Masques" data-en="Masks">Masques</span>
+        <h3 data-fr="L'art du masque africain" data-en="The Art of African Masks">L'art du masque africain</h3>
+        <p data-fr="Un héritage millénaire porteur de spiritualité et d'identité culturelle profonde." data-en="A millennial heritage embodying spirituality and deep cultural identity.">Un héritage millénaire porteur de spiritualité et d'identité culturelle profonde.</p>
+      </div>
+    </div>
+    <div class="culture-card">
+      <div class="culture-card-img" style="height:220px"><img src="assets/images/masque-1.jpg" alt="Sculpture africaine" loading="lazy" /></div>
+      <div class="culture-card-body">
+        <span class="tag" data-fr="Sculpture" data-en="Sculpture">Sculpture</span>
+        <h3 data-fr="Sculpture sur bois" data-en="Wood Carving">Sculpture sur bois</h3>
+        <p data-fr="L'art de sublimer le bois en œuvres chargées d'âme et de beauté." data-en="The art of transforming wood into soul-filled masterpieces.">L'art de sublimer le bois en œuvres chargées d'âme et de beauté.</p>
+      </div>
+    </div>
+    <div class="culture-card">
+      <div class="culture-card-img" style="height:220px"><img src="assets/images/masque-2.jpg" alt="Art africain contemporain" loading="lazy" /></div>
+      <div class="culture-card-body">
+        <span class="tag" data-fr="Art moderne" data-en="Modern Art">Art moderne</span>
+        <h3 data-fr="L'Afrique contemporaine" data-en="Contemporary Africa">L'Afrique contemporaine</h3>
+        <p data-fr="Quand l'artisanat ancestral rencontre le design du XXIe siècle." data-en="When ancestral craftsmanship meets 21st century design.">Quand l'artisanat ancestral rencontre le design du XXIe siècle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="content-section articles-section">
+  <div class="articles-layout">
+    <div class="articles-main">
+      <div class="section-label" data-fr="Articles & Newsletter" data-en="Articles & Newsletter">Articles &amp; Newsletter</div>
+      <h2 class="section-title" data-fr="À la une" data-en="Headlines">À la une</h2>
+      <article class="article-featured">
+        <div class="article-img-wrap"><img src="assets/images/elephants-gabon.jpg" alt="Éléphants du Gabon" loading="lazy" style="width:100%;height:100%;min-height:280px;object-fit:cover" /></div>
+        <div class="article-body">
+          <span class="tag tag--nature" data-fr="Nature · Gabon" data-en="Nature · Gabon">Nature · Gabon</span>
+          <h3 data-fr="Makita et Babika sont nés" data-en="Makita and Babika are Born">Makita et Babika sont nés</h3>
+          <p data-fr="Banaka, la plus vieille éléphante du Gabon, a mis bas deux éléphanteaux. Le Parc National Loango vous invite à cette belle exploration riche en émotion au cœur de cette famille d'éléphant." data-en="Banaka, Gabon's oldest elephant, gave birth to two calves. Loango National Park invites you on this emotionally rich adventure at the heart of this elephant family.">Banaka, la plus vieille éléphante du Gabon, a mis bas deux éléphanteaux. Le Parc National Loango vous invite à cette belle exploration riche en émotion au cœur de cette famille d'éléphant.</p>
+          <footer class="article-footer">
+            <span class="article-author"> Art. Ruth Ded</span>
+            <a href="article-makita.html" class="btn-text" data-fr="Lire la suite →" data-en="Read more →">Lire la suite →</a>
+          </footer>
+        </div>
+      </article>
+      <div class="articles-grid">
+        <article class="article-card">
+          <div class="article-card-img-real"><img src="assets/images/destination-4.jpg" alt="Safari Kenya" loading="lazy" /></div>
+          <div class="article-card-body">
+            <span class="tag tag--safari">Safari</span>
+            <h3 data-fr="Les grandes migrations du Serengeti" data-en="The Great Serengeti Migration">Les grandes migrations du Serengeti</h3>
+            <p data-fr="Des millions d'animaux traversent les plaines en un spectacle unique au monde." data-en="Millions of animals cross the plains in a once-in-a-lifetime spectacle.">Des millions d'animaux traversent les plaines en un spectacle unique au monde.</p>
+            <a href="article-serengeti.html" class="btn-text" data-fr="Lire →" data-en="Read →">Lire →</a>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="article-card-img-real"><img src="assets/images/destination-2.jpg" alt="Faune africaine" loading="lazy" /></div>
+          <div class="article-card-body">
+            <span class="tag tag--culture">Nature</span>
+            <h3 data-fr="La faune africaine, trésor du monde" data-en="African Wildlife, World Treasure">La faune africaine, trésor du monde</h3>
+            <p data-fr="Des paysages habités par une biodiversité sans égale." data-en="Landscapes home to unparalleled biodiversity.">Des paysages habités par une biodiversité sans égale.</p>
+            <a href="article-faune.html" class="btn-text" data-fr="Lire →" data-en="Read →">Lire →</a>
+          </div>
+        </article>
+      </div>
+      <div class="newsletter-box">
+        <h3 data-fr="Abonnez-vous à notre Newsletter" data-en=" Subscribe to our Newsletter"> Abonnez-vous à notre Newsletter</h3>
+        <p data-fr="Recevez les dernières actualités du tourisme africain directement dans votre boîte mail." data-en="Get the latest African tourism news delivered to your inbox.">Recevez les dernières actualités du tourisme africain directement dans votre boîte mail.</p>
+        <div class="newsletter-form">
+          <input type="email" id="newsletterEmail" data-placeholder-fr="Votre adresse email…" data-placeholder-en="Your email address…" placeholder="Votre adresse email…" />
+          <button class="btn-primary" id="newsletterBtn" data-fr="S'abonner" data-en="Subscribe">S'abonner</button>
+        </div>
+      </div>
+    </div>
+    <aside class="articles-sidebar">
+      <div class="sidebar-widget">
+        <div class="sidebar-label" data-fr="Partenaire" data-en="Partner">Partenaire</div>
+        <img src="assets/images/voyage-illustration.jpg" alt="SkyNova" style="width:100%;border-radius:8px;margin-bottom:1rem" loading="lazy" />
+        <a href="sponsors.html" class="btn-outline" style="width:100%;text-align:center;display:block" data-fr="Voir l'offre" data-en="See offer">Voir l'offre</a>
+      </div>
+      <div class="sidebar-widget">
+        <div class="sidebar-label" data-fr="Partenaire" data-en="Partner">Partenaire</div>
+        <img src="assets/images/voyage-family.jpg" alt="Family Travel" style="width:100%;border-radius:8px;margin-bottom:1rem" loading="lazy" />
+        <a href="sponsors.html" class="btn-outline" style="width:100%;text-align:center;display:block" data-fr="Découvrir" data-en="Discover">Découvrir</a>
+      </div>
+      <div class="sidebar-widget">
+        <div class="sidebar-label" data-fr="Tendances" data-en="Trending">Tendances</div>
+        <ul class="trending-list">
+          <li><span class="trend-num">01</span><a href="destination-gabon.html" data-fr="Gabon, nature sauvage" data-en="Gabon, wild nature">Gabon, nature sauvage</a></li>
+          <li><span class="trend-num">02</span><a href="destination-kenya.html" data-fr="Safari au Kenya" data-en="Kenya Safari">Safari au Kenya</a></li>
+          <li><span class="trend-num">03</span><a href="destination-maroc.html" data-fr="Marrakech, la majestueuse" data-en="Marrakech, the Majestic">Marrakech, la majestueuse</a></li>
+          <li><span class="trend-num">04</span><a href="destination-afriquesud.html" data-fr="Cap, bout du monde" data-en="Cape Town, Land's End">Cap, bout du monde</a></li>
+          <li><span class="trend-num">05</span><a href="actualites.html" data-fr="Statistiques 2024" data-en="2024 Statistics">Statistiques 2024</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- GASTRONOMIE -->
+<section class="content-section gastro-section">
+  <div class="section-header">
+    <div class="section-label" data-fr="Gastronomie" data-en="Gastronomy">Gastronomie</div>
+    <h2 class="section-title" data-fr="Les saveurs et les parfums de la restauration africaine" data-en="The Flavours and Aromas of African Cuisine">Les saveurs et les parfums de la restauration africaine</h2>
+  </div>
+  <div class="gastro-grid">
+    <div class="gastro-card" style="padding:0;overflow:hidden">
+      <div class="gastro-img"><img src="assets/images/saveur-1.jpg" alt="Légumes africains" loading="lazy" /></div>
+      <div style="padding:1.25rem"><h4 data-fr="Légumes & Épices" data-en="Vegetables & Spices">Légumes &amp; Épices</h4><p data-fr="Des ingrédients frais et colorés pour une cuisine pleine de vie." data-en="Fresh colourful ingredients for vibrant cuisine.">Des ingrédients frais et colorés pour une cuisine pleine de vie.</p></div>
+    </div>
+    <div class="gastro-card gastro-card--featured" style="padding:0;overflow:hidden;color:var(--dark)">
+      <div class="gastro-img"><img src="assets/images/saveur-2.jpg" alt="Explosion de saveurs" loading="lazy" /></div>
+      <div style="padding:1.25rem"><h4 data-fr="Explosion de saveurs" data-en="Explosion of Flavours">Explosion de saveurs</h4><p style="color:rgba(0,0,0,.7)" data-fr="La richesse des saveurs de l'Afrique de l'Ouest." data-en="The richness of West African flavours.">La richesse des saveurs de l'Afrique de l'Ouest.</p><a href="actualites.html" class="btn-outline" data-fr="Explorer" data-en="Explore">Explorer</a></div>
+    </div>
+    <div class="gastro-card" style="padding:0;overflow:hidden">
+      <div class="gastro-img"><img src="assets/images/saveur-3.jpg" alt="Cuisine au feu" loading="lazy" /></div>
+      <div style="padding:1.25rem"><h4 data-fr="Cuisine au feu" data-en="Fire Cooking">Cuisine au feu</h4><p data-fr="La profondeur de la gastronomie équatoriale cuite sur braises." data-en="The depth of equatorial gastronomy over embers.">La profondeur de la gastronomie équatoriale cuite sur braises.</p></div>
+    </div>
+    <div class="gastro-card" style="padding:0;overflow:hidden">
+      <div class="gastro-img"><img src="assets/images/saveur-4.jpg" alt="African Café" loading="lazy" /></div>
+      <div style="padding:1.25rem"><h4>African Café</h4><p data-fr="Cadre élégant, ambiance chaleureuse, cuisine africaine raffinée." data-en="Elegant setting, warm ambiance, refined African cuisine.">Cadre élégant, ambiance chaleureuse, cuisine africaine raffinée.</p></div>
+    </div>
+  </div>
+  <div class="emirates-banner" style="margin-top:2rem">
+    <div class="emirates-content">
+      <div class="emirates-logo"><img src="assets/images/emirates-affiche.jpg" alt="emirate" width="220" height="150"/></div>
+      <div><h3 data-fr="Volez avec Emirates vers vos destinations africaines" data-en="Fly Emirates to Your African Destinations">Volez avec Emirates vers vos destinations africaines</h3><p style="opacity:.85" data-fr="Des tarifs compétitifs, un service de classe mondiale" data-en="Competitive fares, world-class service">Des tarifs compétitifs, un service de classe mondiale</p></div>
+      <a href="reservation.html" class="btn-primary" data-fr="Réserver" data-en="Book">Réserver</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATISTIQUES -->
+<section class="content-section stats-section">
+  <div class="section-header">
+    <div class="section-label" data-fr="Données & Analyses" data-en="Data & Analysis">Données &amp; Analyses</div>
+    <h2 class="section-title" data-fr="Statistiques du tourisme africain" data-en="African Tourism Statistics">Statistiques du tourisme africain</h2>
+  </div>
+  <div class="stats-layout">
+    <div class="stats-dashboard">
+      <div class="stats-header-bar">
+        <span>Banque de données</span>
+        <div class="stats-tabs"><span class="stats-tab active">Afrique</span><span class="stats-tab">Royaume-uni</span><span class="stats-tab">Etats-unis </span></div>
+      </div>
+      <div class="stats-kpi-row">
+        <div class="kpi"><div class="kpi-value">4,532,234</div><div class="kpi-label" data-fr="Voyageurs enregistrés" data-en="Registered Travellers">Voyageurs enregistrés</div><div class="kpi-change kpi-up">+12%</div></div>
+        <div class="kpi"><div class="kpi-value">425,344</div><div class="kpi-label" data-fr="Nouveaux utilisateurs" data-en="New Users">Nouveaux utilisateurs</div></div>
+        <div class="kpi"><div class="kpi-value">$128,642</div><div class="kpi-label" data-fr="Revenus totaux" data-en="Total Revenue">Revenus totaux</div></div>
+      </div>
+      <div class="stats-bars">
+        <div class="stat-bar-row"><span>🇺🇸 États-Unis</span><div class="bar-wrap"><div class="bar" style="width:85%"></div></div><span>1,891,000</span></div>
+        <div class="stat-bar-row"><span>🇦🇺 Australie</span><div class="bar-wrap"><div class="bar" style="width:55%"></div></div><span>1,025,400</span></div>
+        <div class="stat-bar-row"><span>🇮🇳 Inde</span><div class="bar-wrap"><div class="bar" style="width:48%"></div></div><span>919,200</span></div>
+        <div class="stat-bar-row"><span>🇨🇦 Canada</span><div class="bar-wrap"><div class="bar" style="width:38%"></div></div><span>696,461</span></div>
+      </div>
+    </div>
+    <div class="stats-text">
+      <p data-fr="Ces dernières années, le tourisme africain s'est énormément diversifié avec une priorité pour les affaires notamment dans les pays de l'Est." data-en="In recent years, African tourism has diversified greatly, with a strong business focus in East African countries.">Ces dernières années, le tourisme africain s'est énormément diversifié avec une priorité pour les affaires notamment dans les pays de l'Est.</p>
+      <p data-fr="Le <strong>Kenya</strong> a vu ses recettes touristiques progresser d'environ un tiers en 2023, avec près de 1,95 million de visiteurs et 2,4 millions d'arrivées en 2024." data-en="<strong>Kenya</strong> saw tourism revenue grow by nearly a third in 2023, with 1.95 million visitors and 2.4 million arrivals in 2024.">Le <strong>Kenya</strong> a vu ses recettes touristiques progresser d'environ un tiers en 2023, avec près de 1,95 million de visiteurs et 2,4 millions d'arrivées en 2024.</p>
+      <p data-fr="<strong>L'Éthiopie</strong> affiche une progression de 40% depuis 2019, portée par Addis-Abeba comme hub de conférences panafricaines." data-en="<strong>Ethiopia</strong> shows 40% growth since 2019, driven by Addis Ababa as a pan-African conference hub."><strong>L'Éthiopie</strong> affiche une progression de 40% depuis 2019, portée par Addis-Abeba comme hub de conférences panafricaines.</p>
+      <footer class="article-footer"><span class="article-author"> Art. Ruth Ded</span></footer>
+    </div>
+  </div>
+  <div class="photo-strip">
+    <div class="photo-card"><img src="assets/images/destination-1.jpg" alt="Forêt tropicale" loading="lazy" /></div>
+    <div class="photo-card"><img src="assets/images/destination-2.jpg" alt="Éléphant" loading="lazy" /></div>
+    <div class="photo-card"><img src="assets/images/destination-3.jpg" alt="Girafe" loading="lazy" /></div>
+    <div class="photo-card"><img src="assets/images/destination-4.jpg" alt="Guépard" loading="lazy" /></div>
+  </div>
+  <p class="photo-caption"><em data-fr="Visitez l'Afrique sous un nouveau regard" data-en="Discover Africa through a new lens">Visitez l'Afrique sous un nouveau regard</em></p>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="content-section" style="padding-top:0">
+  <div class="section-header">
+    <div class="section-label" data-fr="Nos destinations" data-en="Our Destinations">Nos destinations</div>
+    <h2 class="section-title" data-fr="Partez à la découverte" data-en="Set Off to Discover">Partez à la découverte</h2>
+  </div>
+  <div class="dest-grid">
+    <a href="destination-gabon.html" class="dest-card">
+      <img src="assets/images/elephants-gabon.jpg" alt="Gabon" loading="lazy" />
+      <div class="dest-card-overlay"><div><div class="dest-region" data-fr="Afrique Centrale" data-en="Central Africa">Afrique Centrale</div><div class="dest-name">Gabon</div></div></div>
+    </a>
+    <a href="destination-kenya.html" class="dest-card">
+      <img src="assets/images/destination-4.jpg" alt="Kenya" loading="lazy" />
+      <div class="dest-card-overlay"><div><div class="dest-region" data-fr="Afrique de l'Est" data-en="East Africa">Afrique de l'Est</div><div class="dest-name">Kenya</div></div></div>
+    </a>
+    <a href="destination-maroc.html" class="dest-card">
+      <img src="assets/images/destination-3.jpg" alt="Maroc" loading="lazy" />
+      <div class="dest-card-overlay"><div><div class="dest-region" data-fr="Maghreb" data-en="Maghreb">Maghreb</div><div class="dest-name">Maroc</div></div></div>
+    </a>
+    <a href="destination-afriquesud.html" class="dest-card">
+      <img src="assets/images/destination-2.jpg" alt="Afrique du Sud" loading="lazy" />
+      <div class="dest-card-overlay"><div><div class="dest-region" data-fr="Afrique Australe" data-en="Southern Africa">Afrique Australe</div><div class="dest-name" data-fr="Afrique du Sud" data-en="South Africa">Afrique du Sud</div></div></div>
+    </a>
+  </div>
+</section>
+
+<!-- PARTENAIRES -->
+<section class="partners-section">
+  <h2 class="partners-title" data-fr="Nos partenaires" data-en="Our Partners">Nos partenaires</h2>
+  <div class="partners-grid">
+  <div class="partner-logo">
+  <img src="assets/images/mcdonalds.jpg" alt="mcdonalds" style="height:50px;width:auto;object-fit:contain;filter:brightness(0.85)" />
+</div>
+   <div class="partner-logo">
+  <img src="assets/images/airfrance.jpg" alt="airfrance" style="height:50px;width:auto;object-fit:contain;filter:brightness(0.85)" />
+</div>
+    <div class="partner-logo">
+  <img src="assets/images/novotel.jpg" alt="novotel" style="height:50px;width:auto;object-fit:contain;filter:brightness(0.85)" />
+</div>
+    <div class="partner-logo">
+  <img src="assets/images/royal-air-maroc.jpg" alt="royal-air-maroc" style="height:50px;width:auto;object-fit:contain;filter:brightness(0.85)" />
+</div>
+        <div class="partner-logo">
+  <img src="assets/images/ethiopian-airlines.jpg" alt="ethiopian-airlines" style="height:50px;width:auto;object-fit:contain;filter:brightness(0.85)" />
+</div>
+    <div class="partner-logo">
+  <img src="assets/images/emirates.png" alt="emirates" style="height:50px;width:auto;object-fit:contain;filter:brightness(0.85)" />
+</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/images/logo-jat.png" alt="JAT" style="height:56px;width:auto;object-fit:contain;margin-bottom:.75rem" />
+      <p class="footer-desc" data-fr="Votre espace pour connaître le tourisme africain." data-en="Your gateway to African tourism.">Votre espace pour connaître le tourisme africain.</p>
+    </div>
+    <div class="footer-links">
+      <h4 data-fr="Navigation" data-en="Navigation">Navigation</h4>
+      <ul>
+        <li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
+        <li><a href="hotels.html" data-fr="Infos Hôtels" data-en="Hotels">Infos Hôtels</a></li>
+        <li><a href="reservation.html" data-fr="Réservation" data-en="Reservation">Réservation</a></li>
+        <li><a href="actualites.html" data-fr="Actu Tourisme" data-en="News">Actu Tourisme</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4 data-fr="Destinations" data-en="Destinations">Destinations</h4>
+      <ul>
+        <li><a href="destination-gabon.html">Gabon</a></li>
+        <li><a href="destination-kenya.html">Kenya</a></li>
+        <li><a href="destination-maroc.html">Maroc</a></li>
+        <li><a href="destination-afriquesud.html" data-fr="Afrique du Sud" data-en="South Africa">Afrique du Sud</a></li>
+      </ul>
+    </div>
+    <div class="footer-social">
+      <h4 data-fr="Retrouvez-nous" data-en="Follow Us">Retrouvez-nous</h4>
+      <div class="social-icons">
+        <a href="https://instagram.com/VOTRE_COMPTE" class="social-icon" aria-label="Instagram">
+          <img src="assets/images/icon-instagram.svg" alt="Instagram" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://facebook.com/VOTRE_COMPTE" class="social-icon" aria-label="Facebook">
+          <img src="assets/images/icon-facebook.svg" alt="Facebook" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://youtube.com/VOTRE_COMPTE" class="social-icon" aria-label="YouTube">
+          <img src="assets/images/icon-youtube.svg" alt="YouTube" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://whatsapp.com/VOTRE_COMPTE" class="social-icon" aria-label="WhatsApp">
+          <img src="assets/images/icon-whatsapp.svg" alt="WhatsApp" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://linkedin.com/VOTRE_COMPTE" class="social-icon" aria-label="LinkedIn">
+          <img src="assets/images/icon-linkedin.svg" alt="LinkedIn" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-fr="© 2026 JAT – Journal Africain du Tourisme. Tous droits réservés." data-en="© 2026 JAT – Journal Africain du Tourisme. All rights reserved.">© 2025 JAT – Journal Africain du Tourisme. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Afrique du Sud - Destination | JAT Journal Africain du Tourisme</title>
+  <meta name="description" content="Decouvrez l Afrique du Sud : Kruger, Le Cap, vignobles, Big Five. Guide JAT tourisme Afrique du Sud."/>
+  <meta property="og:title" content="Afrique du Sud - Destination | JAT"/><meta property="og:image" content="assets/images/destination-2.jpg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <style>
+    .lang-switcher{display:flex;align-items:center;border:1px solid rgba(201,146,42,.4);border-radius:4px;overflow:hidden;margin-left:.75rem}.lang-btn{font-family:var(--font-ui);font-size:.7rem;font-weight:700;letter-spacing:.1em;padding:.35rem .65rem;color:var(--muted);background:none;border:none;cursor:pointer;transition:all var(--transition)}.lang-btn.active{background:var(--gold);color:var(--dark)}
+    .dest-hero{position:relative;height:70vh;min-height:480px;display:flex;align-items:flex-end;overflow:hidden;margin-top:var(--nav-h)}.dest-hero-img{position:absolute;inset:0}.dest-hero-img img{width:100%;height:100%;object-fit:cover}.dest-hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,.3) 60%,transparent 100%)}
+    .dest-hero-content{position:relative;z-index:1;max-width:1300px;width:100%;margin:0 auto;padding:3rem 2rem}.breadcrumb{font-family:var(--font-ui);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:1rem}.breadcrumb a{color:var(--gold)}
+    .dest-hero-content h1{font-family:var(--font-display);font-size:clamp(2.5rem,6vw,5rem);color:#fff;line-height:1.05;margin-bottom:.5rem}.dest-tagline{font-size:1.1rem;color:rgba(255,255,255,.75);font-style:italic}
+    .dest-body{max-width:1300px;margin:0 auto;padding:4rem 2rem;display:grid;grid-template-columns:1fr 340px;gap:3rem}.dest-content h2{font-family:var(--font-display);font-size:1.8rem;color:var(--light);margin:2rem 0 1rem}.dest-content p{font-size:.95rem;color:rgba(245,240,232,.78);line-height:1.85;margin-bottom:1rem}.dest-content strong{color:var(--gold)}
+    .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0}.info-card{background:var(--dark-2);border-radius:var(--radius);padding:1.25rem;border:1px solid rgba(255,255,255,.06)}.info-card-icon{font-size:1.5rem;margin-bottom:.5rem}.info-card-label{font-family:var(--font-ui);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.25rem}.info-card-value{font-size:.9rem;color:var(--light)}
+    .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:2rem 0}.gallery-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:1.2}.gallery-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.gallery-img:hover img{transform:scale(1.05)}
+    .must-see-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.06)}.must-see-item:last-child{border-bottom:none}.must-see-num{font-family:var(--font-ui);font-weight:700;font-size:1.5rem;color:var(--gold);opacity:.5;min-width:40px}.must-see-text h4{font-family:var(--font-ui);font-size:.9rem;font-weight:700;color:var(--light);margin-bottom:.3rem}.must-see-text p{font-size:.83rem;color:var(--muted)}
+    .dest-sidebar{display:flex;flex-direction:column;gap:1.5rem}.sidebar-cta{background:linear-gradient(135deg,var(--green-dark),#0a2a0a);border-radius:var(--radius);padding:2rem;border:1px solid rgba(45,122,45,.3);text-align:center}.sidebar-cta h3{font-family:var(--font-display);font-size:1.3rem;margin-bottom:.75rem}.sidebar-cta p{font-size:.85rem;color:rgba(245,240,232,.7);margin-bottom:1.25rem}
+    .other-dest a{display:flex;align-items:center;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.06);text-decoration:none;transition:opacity var(--transition)}.other-dest a:hover{opacity:.75}.other-dest img{width:60px;height:60px;object-fit:cover;border-radius:6px;flex-shrink:0}.other-dest-info .region{font-family:var(--font-ui);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.other-dest-info .name{font-family:var(--font-display);font-size:.95rem;color:var(--light)}
+    @media(max-width:900px){.dest-body{grid-template-columns:1fr}}@media(max-width:600px){.gallery-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="assets/images/logo-jat.jpg" alt="JAT" style="height:42px;width:auto;object-fit:contain"/></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="hotels.html" class="nav-link" data-fr="Infos Hotels" data-en="Hotels">Infos Hotels</a>
+      <a href="reservation.html" class="nav-link" data-fr="Reservation" data-en="Book">Reservation</a>
+      <a href="actualites.html" class="nav-link" data-fr="Actu Tourisme" data-en="News">Actu Tourisme</a>
+      <a href="sponsors.html" class="nav-link">Sponsors</a>
+      <a href="login.html" class="nav-link nav-login">Log In</a>
+      <button class="nav-search-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+      <div class="lang-switcher"><button class="lang-btn active" id="btnFR">FR</button><button class="lang-btn" id="btnEN">EN</button></div>
+    </nav>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="search-overlay" id="searchOverlay"><input type="text" class="search-input" placeholder="Rechercher..."/><button class="search-close" id="searchClose">X</button></div>
+</header>
+
+<div class="dest-hero">
+  <div class="dest-hero-img"><img src="assets/images/destination-2.jpg" alt="Afrique du Sud"/></div>
+  <div class="dest-hero-content">
+    <div class="breadcrumb"><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a> &rsaquo; <a href="index.html" data-fr="Destinations" data-en="Destinations">Destinations</a> &rsaquo; Afrique du Sud</div>
+    <h1 data-fr="Afrique du Sud" data-en="South Africa">Afrique du Sud</h1>
+    <p class="dest-tagline" data-fr="La Nation Arc-en-ciel" data-en="The Rainbow Nation">La Nation Arc-en-ciel</p>
+  </div>
+</div>
+
+<div class="dest-body">
+  <div class="dest-content">
+    <h2 data-fr="Decouvrez Afrique du Sud" data-en="Discover South Africa">Decouvrez Afrique du Sud</h2>
+    <p data-fr="L Afrique du Sud est l une des destinations les plus polyvalentes au monde. Safaris dans le Kruger, vignobles du Cap, plages de l Ocean Indien, townships vibrants et Route des Jardins en font un pays a nul autre pareil." data-en="South Africa is one of the world's most versatile destinations. Kruger safaris, Cape vineyards, Indian Ocean beaches, vibrant townships and the Garden Route make it a country like no other.">L Afrique du Sud est l une des destinations les plus polyvalentes au monde. Safaris dans le Kruger, vignobles du Cap, plages de l Ocean Indien, townships vibrants et Route des Jardins en font un pays a nul autre pareil.</p>
+    <p data-fr="L Afrique du Sud abrite les Big Five dans plusieurs parcs dont le celebre Kruger, l un des plus vastes reserves d Afrique. Elle est egalement connue pour ses vins primes et sa gastronomie de renommee mondiale." data-en="South Africa is home to the Big Five in several parks including the famous Kruger, one of Africa's largest reserves. It is also known for its award-winning wines and world-renowned gastronomy.">L Afrique du Sud abrite les Big Five dans plusieurs parcs dont le celebre Kruger, l un des plus vastes reserves d Afrique. Elle est egalement connue pour ses vins primes et sa gastronomie de renommee mondiale.</p>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-card-icon">🌡️</div><div class="info-card-label" data-fr="Climat" data-en="Climate">Climat</div><div class="info-card-value" data-fr="Tempere, 10-35°C" data-en="Tempere, 10-35°C">Tempere, 10-35°C</div></div><div class="info-card"><div class="info-card-icon">✈️</div><div class="info-card-label" data-fr="Aeroport" data-en="Airport">Aeroport</div><div class="info-card-value" data-fr="Johannesburg (JNB)" data-en="Johannesburg (JNB)">Johannesburg (JNB)</div></div><div class="info-card"><div class="info-card-icon">💰</div><div class="info-card-label" data-fr="Monnaie" data-en="Currency">Monnaie</div><div class="info-card-value" data-fr="Rand (ZAR)" data-en="Rand (ZAR)">Rand (ZAR)</div></div><div class="info-card"><div class="info-card-icon">📅</div><div class="info-card-label" data-fr="Meilleure periode" data-en="Best Time">Meilleure periode</div><div class="info-card-value" data-fr="Mai-Septembre (safari)" data-en="May-September (safari)">Mai-Septembre (safari)</div></div><div class="info-card"><div class="info-card-icon">🗣️</div><div class="info-card-label" data-fr="Langues" data-en="Languages">Langues</div><div class="info-card-value" data-fr="11 langues officielles" data-en="11 official languages">11 langues officielles</div></div><div class="info-card"><div class="info-card-icon">🛂</div><div class="info-card-label" data-fr="Visa" data-en="Visa">Visa</div><div class="info-card-value" data-fr="Non requis (nombreux pays)" data-en="Not required (many countries)">Non requis (nombreux pays)</div></div>
+    </div>
+    <h2 data-fr="A ne pas manquer" data-en="Must-See">A ne pas manquer</h2>
+    <div class="must-see"><div class="must-see-item"><div class="must-see-num">01</div><div class="must-see-text"><h4 data-fr="Parc Kruger" data-en="Kruger National Park">Parc Kruger</h4><p data-fr="Le plus celebre parc d Afrique australe pour les Big Five : lion, leopard, elephant, buffle, rhinoceros." data-en="The most famous park in southern Africa for the Big Five: lion, leopard, elephant, buffalo, rhino.">Le plus celebre parc d Afrique australe pour les Big Five : lion, leopard, elephant, buffle, rhinoceros.</p></div></div><div class="must-see-item"><div class="must-see-num">02</div><div class="must-see-text"><h4 data-fr="Le Cap - Table Mountain" data-en="Cape Town - Table Mountain">Le Cap - Table Mountain</h4><p data-fr="Table Mountain, le Cap de Bonne-Esperance, Camps Bay et une scene culinaire mondiale." data-en="Table Mountain, Cape of Good Hope, Camps Bay and a world-class culinary scene.">Table Mountain, le Cap de Bonne-Esperance, Camps Bay et une scene culinaire mondiale.</p></div></div><div class="must-see-item"><div class="must-see-num">03</div><div class="must-see-text"><h4 data-fr="Route des Vins - Stellenbosch" data-en="Wine Route - Stellenbosch">Route des Vins - Stellenbosch</h4><p data-fr="Caves centenaires, restaurants gastronomiques et vignes a perte de vue." data-en="Centuries-old cellars, gourmet restaurants and endless vineyards.">Caves centenaires, restaurants gastronomiques et vignes a perte de vue.</p></div></div><div class="must-see-item"><div class="must-see-num">04</div><div class="must-see-text"><h4 data-fr="La Route des Jardins" data-en="The Garden Route">La Route des Jardins</h4><p data-fr="300 km de cote entre forets, lacs et plages sauvages entre Mossel Bay et Port Elizabeth." data-en="300km of coast between forests, lakes and wild beaches from Mossel Bay to Port Elizabeth.">300 km de cote entre forets, lacs et plages sauvages entre Mossel Bay et Port Elizabeth.</p></div></div></div>
+    <h2 data-fr="Galerie" data-en="Gallery">Galerie</h2>
+    <div class="gallery-grid"><div class="gallery-img"><img src="assets/images/destination-2.jpg" alt="Elephant Afrique du Sud" loading="lazy"/></div><div class="gallery-img"><img src="assets/images/destination-4.jpg" alt="Faune" loading="lazy"/></div><div class="gallery-img"><img src="assets/images/cover_afrique.jpg" alt="Savane" loading="lazy"/></div><div class="gallery-img"><img src="assets/images/destination-1.jpg" alt="Nature" loading="lazy"/></div></div>
+  </div>
+  <aside class="dest-sidebar">
+    <div class="sidebar-cta">
+      <h3 data-fr="Planifiez votre voyage" data-en="Plan Your Trip">Planifiez votre voyage</h3>
+      <p data-fr="Notre equipe organise votre sejour sur mesure." data-en="Our team organises your tailored stay.">Notre equipe organise votre sejour sur mesure.</p>
+      <a href="reservation.html" class="btn-primary" style="display:block;text-align:center" data-fr="Reserver maintenant" data-en="Book Now">Reserver maintenant</a>
+    </div>
+    <div class="sidebar-widget">
+      <div class="sidebar-label" data-fr="Autres destinations" data-en="Other Destinations">Autres destinations</div>
+      <div class="other-dest"><a href="destination-gabon.html"><img src="assets/images/elephants-gabon.jpg" alt="Gabon"/><div class="other-dest-info"><div class="region" data-fr="Afrique Centrale" data-en="Central Africa">Afrique Centrale</div><div class="name" data-fr="Gabon" data-en="Gabon">Gabon</div></div></a><a href="destination-kenya.html"><img src="assets/images/destination-4.jpg" alt="Kenya"/><div class="other-dest-info"><div class="region" data-fr="Afrique de l Est" data-en="East Africa">Afrique de l Est</div><div class="name" data-fr="Kenya" data-en="Kenya">Kenya</div></div></a><a href="destination-maroc.html"><img src="assets/images/destination-3.jpg" alt="Maroc"/><div class="other-dest-info"><div class="region" data-fr="Maghreb" data-en="Maghreb">Maghreb</div><div class="name" data-fr="Maroc" data-en="Morocco">Maroc</div></div></a></div>
+    </div>
+    <div class="sidebar-widget newsletter-box" style="padding:1.5rem">
+      <h3 style="font-size:1.05rem;margin-bottom:.5rem">Newsletter</h3>
+      <div class="newsletter-form" style="flex-direction:column;gap:.75rem">
+        <input type="email" id="newsletterEmail" placeholder="Email..." data-placeholder-fr="Votre email..." data-placeholder-en="Your email..."/>
+        <button class="btn-primary" id="newsletterBtn" style="width:100%;text-align:center" data-fr="S abonner" data-en="Subscribe">S abonner</button>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><img src="assets/images/logo-jat.jpg" alt="JAT" style="height:50px;width:auto;object-fit:contain;margin-bottom:.75rem"/><p class="footer-desc" data-fr="Votre espace pour connaitre le tourisme africain." data-en="Your gateway to African tourism.">Votre espace pour connaitre le tourisme africain.</p></div>
+    <div class="footer-links"><h4>Navigation</h4><ul><li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li><li><a href="hotels.html" data-fr="Hotels" data-en="Hotels">Hotels</a></li><li><a href="reservation.html" data-fr="Reservation" data-en="Book">Reservation</a></li><li><a href="actualites.html" data-fr="Actualites" data-en="News">Actualites</a></li></ul></div>
+    <div class="footer-links"><h4>Destinations</h4><ul><li><a href="destination-gabon.html">Gabon</a></li><li><a href="destination-kenya.html">Kenya</a></li><li><a href="destination-maroc.html">Maroc</a></li><li><a href="destination-afriquesud.html" data-fr="Afrique du Sud" data-en="South Africa">Afrique du Sud</a></li></ul></div>
+    <div class="footer-social"><h4 data-fr="Retrouvez-nous" data-en="Follow Us">Retrouvez-nous</h4><div class="social-icons"><a href="#" class="social-icon">Instagram</a><a href="#" class="social-icon">Facebook</a><a href="#" class="social-icon">YouTube</a></div></div>
+  </div>
+  <div class="footer-bottom"><p data-fr="2025 JAT - Tous droits reserves." data-en="2025 JAT - All rights reserved.">2025 JAT - Tous droits reserves.</p></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

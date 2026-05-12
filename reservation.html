@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Réservation – JAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .page-hero { padding:calc(var(--nav-h) + 4rem) 2rem 4rem; background:linear-gradient(135deg,#0a1a0a,#0F0F0F); text-align:center; }
+    .page-hero h1 { font-family:var(--font-display); font-size:clamp(2rem,5vw,3.5rem); color:var(--light); margin-bottom:1rem; }
+    .page-hero p  { color:var(--muted); max-width:600px; margin:0 auto; }
+
+    .reservation-wrap { max-width:900px; margin:0 auto; padding:3rem 2rem 5rem; }
+
+    .res-form { background:var(--dark-2); border-radius:var(--radius-lg); padding:3rem; border:1px solid rgba(255,255,255,.06); }
+    .form-title { font-family:var(--font-display); font-size:1.8rem; color:var(--light); margin-bottom:.5rem; }
+    .form-subtitle { color:var(--muted); font-size:.9rem; margin-bottom:2.5rem; }
+
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+    .form-group { display:flex; flex-direction:column; gap:.5rem; }
+    .form-group.full { grid-column:span 2; }
+    .form-label { font-family:var(--font-ui); font-size:.75rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+    .form-control {
+      padding:.85rem 1rem;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:6px;
+      color:var(--light);
+      font-family:var(--font-body);
+      font-size:.95rem;
+      outline:none;
+      transition:border-color var(--transition),background var(--transition);
+    }
+    .form-control:focus { border-color:var(--gold); background:rgba(201,146,42,.06); }
+    select.form-control option { background:var(--dark-2); }
+
+    .form-actions { margin-top:2rem; display:flex; gap:1rem; justify-content:flex-end; }
+
+    .confirmation-box { display:none; background:linear-gradient(135deg,var(--green-dark),#0a2a0a); border:1px solid rgba(45,122,45,.4); border-radius:var(--radius); padding:2rem; text-align:center; margin-top:2rem; }
+    .confirmation-box h3 { font-family:var(--font-display); font-size:1.5rem; color:var(--light); margin-bottom:.5rem; }
+    .confirmation-box p { color:rgba(245,240,232,.7); }
+
+    @media(max-width:600px){ .form-grid{grid-template-columns:1fr;} .form-group.full{grid-column:auto;} .form-actions{flex-direction:column;} }
+  </style>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo-jat.png" alt="Logo JAT" 
+       style="height:100px;width:auto;object-fit:contain;margin-left:8px;" />
+        <span class="logo-sub">Journal Africain du <em>Tourisme</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="hotels.html" class="nav-link">Infos Hôtels</a>
+        <a href="reservation.html" class="nav-link active">Réservation</a>
+        <a href="actualites.html" class="nav-link">Actu Tourisme</a>
+        <a href="sponsors.html" class="nav-link">Sponsors</a>
+        <a href="login.html" class="nav-link nav-login">Log In</a>
+        <button class="nav-search-btn" aria-label="Recherche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </nav>
+      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="search-overlay" id="searchOverlay">
+      <input type="text" placeholder="Rechercher…" class="search-input" />
+      <button class="search-close" id="searchClose">✕</button>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="section-label">Planifiez votre voyage</div>
+    <h1>Réservation</h1>
+    <p>Remplissez le formulaire ci-dessous pour réserver votre séjour en Afrique.</p>
+  </div>
+
+  <div class="reservation-wrap">
+    <div class="res-form">
+      <h2 class="form-title">Formulaire de réservation</h2>
+      <p class="form-subtitle">Tous les champs marqués sont requis. Notre équipe vous contactera dans les 24h.</p>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">Prénom</label>
+          <input type="text" class="form-control" placeholder="Jean" id="firstName" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nom</label>
+          <input type="text" class="form-control" placeholder="Dupont" id="lastName" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="jean@exemple.com" id="email" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Téléphone</label>
+          <input type="tel" class="form-control" placeholder="+241 00 000 000" id="phone" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Destination</label>
+          <select class="form-control" id="destination">
+            <option value="">— Choisir —</option>
+            <option>Kenya – Nairobi</option>
+            <option>Kenya – Masai Mara</option>
+            <option>Maroc – Marrakech</option>
+            <option>Sénégal – Dakar</option>
+            <option>Tanzanie – Serengeti</option>
+            <option>Seychelles</option>
+            <option>Côte d'Ivoire – Abidjan</option>
+            <option>Gabon – Libreville</option>
+            <option>Éthiopie – Addis-Abeba</option>
+            <option>Autre destination</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Type de séjour</label>
+          <select class="form-control" id="stayType">
+            <option value="">— Choisir —</option>
+            <option>Safari</option>
+            <option>City break</option>
+            <option>Plage & détente</option>
+            <option>Culture & patrimoine</option>
+            <option>Affaires</option>
+            <option>Aventure & trek</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Date d'arrivée</label>
+          <input type="date" class="form-control" id="arrival" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Date de départ</label>
+          <input type="date" class="form-control" id="departure" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nombre de voyageurs</label>
+          <input type="number" class="form-control" min="1" max="50" value="2" id="travelers" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Budget estimé (USD)</label>
+          <select class="form-control" id="budget">
+            <option>Moins de $500</option>
+            <option>$500 – $1 000</option>
+            <option selected>$1 000 – $3 000</option>
+            <option>$3 000 – $7 000</option>
+            <option>Plus de $7 000</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label class="form-label">Message / Demandes spéciales</label>
+          <textarea class="form-control" rows="4" placeholder="Précisez vos besoins, préférences ou questions…" id="message"></textarea>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn-outline" onclick="document.querySelectorAll('.form-control').forEach(el=>el.value='')">Réinitialiser</button>
+        <button class="btn-primary" id="submitBtn">Envoyer la demande →</button>
+      </div>
+
+      <div class="confirmation-box" id="confirmBox">
+        <div style="font-size:3rem;margin-bottom:1rem">✅</div>
+        <h3>Demande envoyée !</h3>
+        <p>Merci pour votre demande. Notre équipe vous contactera dans les 24h pour confirmer votre réservation.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo-mark footer-logo">
+        <img src="assets/images/logo-jat.png" alt="Logo JAT" 
+       style="height:100px;width:auto;object-fit:contain;margin-left:8px;" />
+      <p class="logo-sub">Journal Africain du <em>Tourisme</em></p>
+      <p class="footer-desc">Votre espace pour connaître le tourisme africain.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="hotels.html">Infos Hôtels</a></li>
+        <li><a href="reservation.html">Réservation</a></li>
+        <li><a href="actualites.html">Actu Tourisme</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Informations</h4>
+      <ul>
+        <li><a href="#">À propos</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Confidentialité</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Retrouvez-nous</h4>
+      <div class="social-icons">
+        <a href="https://instagram.com/VOTRE_COMPTE" class="social-icon" aria-label="Instagram">
+          <img src="assets/images/icon-instagram.svg" alt="Instagram" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://facebook.com/VOTRE_COMPTE" class="social-icon" aria-label="Facebook">
+          <img src="assets/images/icon-facebook.svg" alt="Facebook" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://youtube.com/VOTRE_COMPTE" class="social-icon" aria-label="YouTube">
+          <img src="assets/images/icon-youtube.svg" alt="YouTube" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://whatsapp.com/VOTRE_COMPTE" class="social-icon" aria-label="WhatsApp">
+          <img src="assets/images/icon-whatsapp.svg" alt="WhatsApp" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+        <a href="https://linkedin.com/VOTRE_COMPTE" class="social-icon" aria-label="LinkedIn">
+          <img src="assets/images/icon-linkedin.svg" alt="LinkedIn" style="width:22px;height:22px;object-fit:contain" />
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 JAT – Journal Africain du Tourisme. Tous droits réservés.</p>
+  </div>
+</footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('submitBtn').addEventListener('click', () => {
+      const firstName = document.getElementById('firstName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const destination = document.getElementById('destination').value;
+      if (!firstName || !email || !destination) {
+        alert('Veuillez remplir au moins votre prénom, email et destination.');
+        return;
+      }
+      document.getElementById('confirmBox').style.display = 'block';
+      document.getElementById('submitBtn').disabled = true;
+      document.getElementById('confirmBox').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

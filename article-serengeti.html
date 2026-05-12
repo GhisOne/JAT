@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Les grandes migrations du Serengeti | JAT Journal Africain du Tourisme</title>
+  <meta name="description" content="Chaque annee, 1,5 million de gnous traversent le Serengeti. Decouvrez tout sur la grande migration africaine avec JAT."/>
+  <meta property="og:title" content="Les grandes migrations du Serengeti | JAT"/><meta property="og:image" content="assets/images/destination-4.jpg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Josefin+Sans:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <style>
+    .lang-switcher{display:flex;align-items:center;border:1px solid rgba(201,146,42,.4);border-radius:4px;overflow:hidden;margin-left:.75rem}.lang-btn{font-family:var(--font-ui);font-size:.7rem;font-weight:700;letter-spacing:.1em;padding:.35rem .65rem;color:var(--muted);background:none;border:none;cursor:pointer;transition:all var(--transition)}.lang-btn.active{background:var(--gold);color:var(--dark)}
+    .article-hero{position:relative;height:60vh;min-height:420px;display:flex;align-items:flex-end;overflow:hidden;margin-top:var(--nav-h)}.article-hero-img{position:absolute;inset:0}.article-hero-img img{width:100%;height:100%;object-fit:cover}.article-hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.2) 70%,transparent 100%)}
+    .article-hero-content{position:relative;z-index:1;max-width:900px;margin:0 auto;width:100%;padding:3rem 2rem}.breadcrumb{font-family:var(--font-ui);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:1rem}.breadcrumb a{color:var(--gold)}
+    .article-hero-content h1{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.8rem);color:#fff;line-height:1.1;margin-bottom:.75rem}
+    .art-meta{font-family:var(--font-ui);font-size:.78rem;color:rgba(255,255,255,.6);display:flex;gap:1.5rem;flex-wrap:wrap}
+    .art-wrap{max-width:1200px;margin:0 auto;padding:4rem 2rem;display:grid;grid-template-columns:1fr 300px;gap:3rem}
+    .art-body p{font-size:1rem;color:rgba(245,240,232,.82);line-height:1.9;margin-bottom:1.4rem}.art-body h2{font-family:var(--font-display);font-size:1.6rem;color:var(--light);margin:2.5rem 0 1rem}.art-body strong{color:var(--gold)}.art-body blockquote{border-left:3px solid var(--gold);padding-left:1.5rem;margin:2rem 0;font-style:italic;color:var(--muted)}
+    .art-img{border-radius:var(--radius);overflow:hidden;margin:2rem 0}.art-img img{width:100%;object-fit:cover;border-radius:var(--radius)}
+    .art-sidebar{display:flex;flex-direction:column;gap:1.5rem}.art-author-card{background:var(--dark-2);border-radius:var(--radius);padding:1.5rem;border:1px solid rgba(255,255,255,.06);text-align:center}.art-author-avatar{width:64px;height:64px;border-radius:50%;background:var(--gold);margin:0 auto .75rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem}.art-author-name{font-family:var(--font-display);font-size:1.1rem;color:var(--light);margin-bottom:.25rem}.art-author-role{font-size:.8rem;color:var(--muted)}
+    .related-articles a{display:flex;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.06);text-decoration:none;transition:opacity var(--transition)}.related-articles a:hover{opacity:.75}.related-articles img{width:64px;height:64px;object-fit:cover;border-radius:6px;flex-shrink:0}.related-info .rel-cat{font-family:var(--font-ui);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}.related-info .rel-title{font-size:.88rem;color:var(--light)}
+    @media(max-width:900px){.art-wrap{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="assets/images/logo-jat.jpg" alt="JAT" style="height:42px;width:auto;object-fit:contain"/></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="hotels.html" class="nav-link" data-fr="Infos Hotels" data-en="Hotels">Infos Hotels</a>
+      <a href="reservation.html" class="nav-link" data-fr="Reservation" data-en="Book">Reservation</a>
+      <a href="actualites.html" class="nav-link active" data-fr="Actu Tourisme" data-en="News">Actu Tourisme</a>
+      <a href="sponsors.html" class="nav-link">Sponsors</a>
+      <a href="login.html" class="nav-link nav-login">Log In</a>
+      <button class="nav-search-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+      <div class="lang-switcher"><button class="lang-btn active" id="btnFR">FR</button><button class="lang-btn" id="btnEN">EN</button></div>
+    </nav>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+  <div class="search-overlay" id="searchOverlay"><input type="text" class="search-input" placeholder="Rechercher..."/><button class="search-close" id="searchClose">X</button></div>
+</header>
+
+<div class="article-hero">
+  <div class="article-hero-img"><img src="assets/images/destination-4.jpg" alt="Les grandes migrations du Serengeti"/></div>
+  <div class="article-hero-content">
+    <div class="breadcrumb"><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a> &rsaquo; <a href="actualites.html" data-fr="Actualites" data-en="News">Actualites</a> &rsaquo; <span data-fr="Safari" data-en="Safari">Safari</span></div>
+    <span class="tag" style="margin-bottom:.75rem;display:inline-block" data-fr="Safari" data-en="Safari">Safari</span>
+    <h1 data-fr="Les grandes migrations du Serengeti" data-en="The Great Serengeti Migration">Les grandes migrations du Serengeti</h1>
+    <div class="art-meta">
+      <span>📅 8 Avril 2025</span>
+      <span>✍️ Ruth Ded</span>
+      <span data-fr="⏱️ 6 min de lecture" data-en="⏱️ 6 min read">⏱️ 6 min de lecture</span>
+    </div>
+  </div>
+</div>
+
+<div class="art-wrap">
+  <article class="art-body">
+    <p data-fr="Chaque annee, entre juillet et octobre, l un des spectacles les plus saisissants de la planete se deroule dans la savane d Afrique de l Est : la grande migration du Serengeti. Plus de 1,5 million de gnous, accompagnes de centaines de milliers de zebres et d antilopes, entreprennent un voyage circulaire d environ 1 800 km a la recherche d herbe fraiche et d eau." data-en="Each year, between July and October, one of the planet's most spectacular shows unfolds on the East African savanna: the great Serengeti migration. Over 1.5 million wildebeest, accompanied by hundreds of thousands of zebras and antelopes, undertake a circular journey of approximately 1,800 km in search of fresh grass and water.">Chaque annee, entre juillet et octobre, l un des spectacles les plus saisissants de la planete se deroule dans la savane d Afrique de l Est : la grande migration du Serengeti. Plus de 1,5 million de gnous, accompagnes de centaines de milliers de zebres et d antilopes, entreprennent un voyage circulaire d environ 1 800 km a la recherche d herbe fraiche et d eau.</p>
+        <div class="art-img"><img src="assets/images/destination-4.jpg" alt="Safari Serengeti" loading="lazy"/></div>
+        <h2 data-fr="Un cycle naturel d une precision remarquable" data-en="A Remarkably Precise Natural Cycle">Un cycle naturel d une precision remarquable</h2>
+        <p data-fr="La migration n a pas de point de depart ni d arrivee fixe : elle suit le cycle des pluies et la pousse de l herbe. Entre janvier et mars, les gnous mettent bas dans le sud du Serengeti tanzanien, pres de la zone de Ndutu. Puis, au fur et a mesure que les pluies progressent vers le nord, les troupeaux migrent, traversant notamment la riviere Mara entre juillet et septembre : le moment le plus spectaculaire, avec les redoutables crocodiles du Nil en embuscade." data-en="The migration has no fixed start or end point: it follows the rain cycle and grass growth. Between January and March, wildebeest calve in the southern Tanzanian Serengeti, near the Ndutu area. Then, as rains progress northward, the herds migrate, notably crossing the Mara River between July and September: the most spectacular moment, with the formidable Nile crocodiles lying in wait.">La migration n a pas de point de depart ni d arrivee fixe : elle suit le cycle des pluies et la pousse de l herbe. Entre janvier et mars, les gnous mettent bas dans le sud du Serengeti tanzanien, pres de la zone de Ndutu. Puis, au fur et a mesure que les pluies progressent vers le nord, les troupeaux migrent, traversant notamment la riviere Mara entre juillet et septembre : le moment le plus spectaculaire, avec les redoutables crocodiles du Nil en embuscade.</p>
+        <blockquote data-fr="La traversee de la Mara est une experience qui vous coupe le souffle. Les gnous sautent dans le courant, les crocodiles attaquent, et pourtant ils continuent. C est la vie dans toute sa puissance." data-en="The Mara crossing is a breathtaking experience. The wildebeest leap into the current, the crocodiles attack, yet they continue. It is life in all its power.">"La traversee de la Mara est une experience qui vous coupe le souffle."</blockquote>
+        <h2 data-fr="Comment assister a la grande migration ?" data-en="How to Witness the Great Migration?">Comment assister a la grande migration ?</h2>
+        <p data-fr="La reserve nationale du Masai Mara au Kenya et le parc du Serengeti en Tanzanie sont les deux poles de la migration. Pour maximiser vos chances d observer une traversee de riviere, il est conseille de sejourner dans la zone du triangle de la Mara entre juillet et septembre. De nombreux camps de safari mobiles suivent les troupeaux et offrent une experience au plus pres de la nature." data-en="The Masai Mara National Reserve in Kenya and Serengeti Park in Tanzania are the two poles of the migration. To maximise your chances of witnessing a river crossing, it is advisable to stay in the Mara Triangle area between July and September. Many mobile safari camps follow the herds and offer an immersive nature experience.">La reserve nationale du Masai Mara au Kenya et le parc du Serengeti en Tanzanie sont les deux poles de la migration. Pour maximiser vos chances d observer une traversee de riviere, il est conseille de sejourner dans la zone du triangle de la Mara entre juillet et septembre. De nombreux camps de safari mobiles suivent les troupeaux et offrent une experience au plus pres de la nature.</p>
+        <p data-fr="Les records de 2024 sont impressionnants : le Kenya a enregistre 2,4 millions d arrivees touristiques, avec une forte progression liee au tourisme de nature. Les recettes du secteur ont progresse d un tiers, confirmant le Masai Mara comme l une des destinations safari les plus rentables du continent africain." data-en="2024 records are impressive: Kenya recorded 2.4 million tourist arrivals, with strong growth driven by nature tourism. Sector revenues grew by a third, confirming the Masai Mara as one of the most profitable safari destinations on the continent.">Les records de 2024 sont impressionnants : le Kenya a enregistre 2,4 millions d arrivees touristiques, avec une forte progression liee au tourisme de nature.</p>
+    <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:1rem;flex-wrap:wrap">
+      <a href="reservation.html" class="btn-primary" data-fr="Planifier mon voyage" data-en="Plan My Trip">Planifier mon voyage</a>
+      <a href="actualites.html" class="btn-outline" data-fr="Autres articles" data-en="More Articles">Autres articles</a>
+    </div>
+  </article>
+  <aside class="art-sidebar">
+    <div class="art-author-card">
+      <div class="art-author-avatar">✍️</div>
+      <div class="art-author-name">Ruth Ded</div>
+      <div class="art-author-role" data-fr="Redactrice en chef - JAT" data-en="Editor in Chief - JAT">Redactrice en chef - JAT</div>
+    </div>
+    <div class="sidebar-widget">
+      <div class="sidebar-label" data-fr="Articles lies" data-en="Related Articles">Articles lies</div>
+      <div class="related-articles">
+        <a href="article-makita.html"><img src="assets/images/elephants-gabon.jpg" alt="Makita"/><div class="related-info"><div class="rel-cat">Nature</div><div class="rel-title" data-fr="Makita et Babika sont nes" data-en="Makita and Babika are born">Makita et Babika sont nes</div></div></a>
+        <a href="article-serengeti.html"><img src="assets/images/destination-4.jpg" alt="Serengeti"/><div class="related-info"><div class="rel-cat">Safari</div><div class="rel-title" data-fr="Grandes migrations du Serengeti" data-en="Great Serengeti Migration">Grandes migrations du Serengeti</div></div></a>
+        <a href="article-faune.html"><img src="assets/images/destination-2.jpg" alt="Faune"/><div class="related-info"><div class="rel-cat">Nature</div><div class="rel-title" data-fr="La faune africaine, tresor du monde" data-en="African Wildlife, World Treasure">La faune africaine, tresor du monde</div></div></a>
+      </div>
+    </div>
+    <div class="sidebar-widget newsletter-box" style="padding:1.5rem">
+      <h3 style="font-size:1.05rem;margin-bottom:.5rem">Newsletter</h3>
+      <div class="newsletter-form" style="flex-direction:column;gap:.75rem">
+        <input type="email" id="newsletterEmail" placeholder="Email..." data-placeholder-fr="Votre email..." data-placeholder-en="Your email..."/>
+        <button class="btn-primary" id="newsletterBtn" style="width:100%;text-align:center" data-fr="S abonner" data-en="Subscribe">S abonner</button>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><img src="assets/images/logo-jat.jpg" alt="JAT" style="height:50px;width:auto;object-fit:contain;margin-bottom:.75rem"/><p class="footer-desc" data-fr="Votre espace pour connaitre le tourisme africain." data-en="Your gateway to African tourism.">Votre espace pour connaitre le tourisme africain.</p></div>
+    <div class="footer-links"><h4>Navigation</h4><ul><li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li><li><a href="hotels.html" data-fr="Hotels" data-en="Hotels">Hotels</a></li><li><a href="reservation.html" data-fr="Reservation" data-en="Book">Reservation</a></li><li><a href="actualites.html" data-fr="Actualites" data-en="News">Actualites</a></li></ul></div>
+    <div class="footer-links"><h4>Destinations</h4><ul><li><a href="destination-gabon.html">Gabon</a></li><li><a href="destination-kenya.html">Kenya</a></li><li><a href="destination-maroc.html">Maroc</a></li><li><a href="destination-afriquesud.html" data-fr="Afrique du Sud" data-en="South Africa">Afrique du Sud</a></li></ul></div>
+    <div class="footer-social"><h4 data-fr="Retrouvez-nous" data-en="Follow Us">Retrouvez-nous</h4><div class="social-icons"><a href="#" class="social-icon">📸</a><a href="#" class="social-icon">📘</a><a href="#" class="social-icon">▶️</a><a href="#" class="social-icon">💬</a></div></div>
+  </div>
+  <div class="footer-bottom"><p>2025 JAT - Tous droits reserves.</p></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
